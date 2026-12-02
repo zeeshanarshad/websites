@@ -15,3 +15,18 @@ Sharpen your skills through hands-on coding practice
 
 https://www.codechef.com/practice
 Practice over 5000+ problems and challenges in coding languages
+
+https://www.w3schools.com/practice/
+Practice Coding Problems
+
+
+
+
+
+
+
+
+
+
+
+
